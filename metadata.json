@@ -1,0 +1,6 @@
+{
+  "name": "FreshDrop Laundry",
+  "description": "Premium laundry and garment care in Korlagunta, Tirupati with doorstep pickup via Rapido Captains, transparent pricing, live 8-stage tracking, and operations suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
